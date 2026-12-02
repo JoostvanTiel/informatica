@@ -64,7 +64,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Hoofdstuk 8: Webshopproject - afronding en presentatie" href="hoofdstuk8.html" />
+    <link rel="next" title="Hoofdstuk 8: Webshopproject - afronding en beoordeling" href="hoofdstuk8.html" />
     <link rel="prev" title="Hoofdstuk 6: PHP + MySQL - INSERT, UPDATE en DELETE via formulieren" href="hoofdstuk6.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -266,7 +266,7 @@
 <li class="toctree-l2"><a class="reference internal" href="hoofdstuk5.html">Hoofdstuk 5: PHP + MySQL - gegevens tonen</a></li>
 <li class="toctree-l2"><a class="reference internal" href="hoofdstuk6.html">Hoofdstuk 6: PHP + MySQL - INSERT, UPDATE en DELETE via formulieren</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">Hoofdstuk 7: Webshopproject - basisopzet en CRUD</a></li>
-<li class="toctree-l2"><a class="reference internal" href="hoofdstuk8.html">Hoofdstuk 8: Webshopproject - afronding en presentatie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hoofdstuk8.html">Hoofdstuk 8: Webshopproject - afronding en beoordeling</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../blok6/index.html">4ha blok 6</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -472,19 +472,14 @@
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#leerdoelen">Leerdoelen</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#projectcontext">1. Projectcontext</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waarom-is-een-webshop-een-goed-project">Waarom is een webshop een goed project?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#projectcontext">1. Projectcontext</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datamodel">2. Datamodel</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bouwstrategie-stap-voor-stap">3. Bouwstrategie (stap voor stap)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#testplan-maak-dit-meteen">Testplan: maak dit meteen</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datamodel">2. Datamodel</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waar-moet-je-bij-het-datamodel-aan-denken">Waar moet je bij het datamodel aan denken?</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#voorbeeld-van-logisch-nadenken">Voorbeeld van logisch nadenken</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bouwstrategie">3. Bouwstrategie</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waarom-deze-volgorde">Waarom deze volgorde?</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#goede-ontwikkelhabits">Goede ontwikkelhabits</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#testplan-maak-dit-meteen">Testplan: Maak dit METEEN!</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#waarop-word-je-al-beoordeeld-in-hoofdstuk-7">4. Waarop word je al beoordeeld in hoofdstuk 7?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bewijs-dat-je-moet-bewaren">Bewijs dat je moet bewaren</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#opdrachten">Opdrachten</a><ul class="nav section-nav flex-column">
@@ -521,7 +516,7 @@
 <li><p>basis-CRUD bouwen voor producten;</p></li>
 <li><p>gestructureerd testen tijdens het bouwen.</p></li>
 </ul>
-<p>Aan het einde van dit hoofdstuk heb je een eerste werkende versie van je webshop.</p>
+<p>Aan het einde van dit hoofdstuk heb je een eerste werkende versie van je webshop plus bewijs voor de beoordeling in hoofdstuk 8.</p>
 </section>
 <hr class="docutils" />
 <section id="projectcontext">
@@ -542,11 +537,6 @@
 <li><p>product toevoegen;</p></li>
 <li><p>product aanpassen.</p></li>
 </ul>
-<section id="waarom-is-een-webshop-een-goed-project">
-<h3>Waarom is een webshop een goed project?<a class="headerlink" href="#waarom-is-een-webshop-een-goed-project" title="Link to this heading">#</a></h3>
-<p>Een webshop laat veel leerdoelen samenkomen: databases, query’s, formulieren, HTML, PHP en veiligheid. Het is dus een ideaal eindproject omdat je alle onderdelen van dit blok in een praktisch voorbeeld kunt inzetten.</p>
-<p>In plaats van losse SQL-opdrachten te maken, ga je nu een echte applicatie bouwen met een duidelijke gebruikersdoelstelling.</p>
-</section>
 </section>
 <hr class="docutils" />
 <section id="datamodel">
@@ -563,25 +553,12 @@
 <li><p>verplichte velden;</p></li>
 <li><p>relaties tussen tabellen.</p></li>
 </ul>
-<section id="waar-moet-je-bij-het-datamodel-aan-denken">
-<h3>Waar moet je bij het datamodel aan denken?<a class="headerlink" href="#waar-moet-je-bij-het-datamodel-aan-denken" title="Link to this heading">#</a></h3>
-<p>Je bouwt niet zomaar tabellen, maar een logische structuur. Een product heeft een naam, prijs en voorraad. Een bestelling hoort bij een gebruiker en bevat meestal meerdere producten. Als je dit goed ontwerpt, wordt het bouwen van formulieren en query’s veel eenvoudiger.</p>
+<p>Een goed datamodel is het fundament van je project en telt mee in de beoordeling.</p>
 </section>
-<section id="voorbeeld-van-logisch-nadenken">
-<h3>Voorbeeld van logisch nadenken<a class="headerlink" href="#voorbeeld-van-logisch-nadenken" title="Link to this heading">#</a></h3>
-<ul class="simple">
-<li><p>elk product heeft een unieke <code class="docutils literal notranslate"><span class="pre">id</span></code>;</p></li>
-<li><p>een bestelling verwijst naar een gebruiker via een <code class="docutils literal notranslate"><span class="pre">user_id</span></code>;</p></li>
-<li><p>een artikel hoort bij een product en een bestelling;</p></li>
-<li><p>een prijs en voorraad zijn belangrijke informatie die je niet wilt missen.</p></li>
-</ul>
-<p>Een goed datamodel is het fundament van een goed project.</p>
-</section>
-</section>
-<section id="bouwstrategie">
-<h2>3. Bouwstrategie<a class="headerlink" href="#bouwstrategie" title="Link to this heading">#</a></h2>
-<p>In projecten met langdurige opslag wordt vaak gewerkt met het CRUD-model. CRUD staat voor ‘Create’, ‘Read’, ‘Update’ en ‘Delete’. Dit is een handige afkorting waarmee je kunt checken of je project aan alle eisen voldoet.
-Werk in deze volgorde:</p>
+<hr class="docutils" />
+<section id="bouwstrategie-stap-voor-stap">
+<h2>3. Bouwstrategie (stap voor stap)<a class="headerlink" href="#bouwstrategie-stap-voor-stap" title="Link to this heading">#</a></h2>
+<p>Gebruik deze volgorde:</p>
 <ol class="arabic simple">
 <li><p>database opzetten;</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">READ</span></code> bouwen (overzichtspagina);</p></li>
@@ -589,24 +566,10 @@ Werk in deze volgorde:</p>
 <li><p><code class="docutils literal notranslate"><span class="pre">UPDATE</span></code> toevoegen;</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">DELETE</span></code> toevoegen.</p></li>
 </ol>
-<p>Zo houd je overzicht en kun je tussendoor testen.</p>
-<section id="waarom-deze-volgorde">
-<h3>Waarom deze volgorde?<a class="headerlink" href="#waarom-deze-volgorde" title="Link to this heading">#</a></h3>
-<p>Je wilt kleine successen bouwen. Eerst zorg je dat je data überhaupt kunt zien. Daarna voeg je een nieuwe product toe. Daarna kun je een product aanpassen. Pas als dat werkt, kun je het verwijderen. Zo voorkom je dat je later midden in een chaos van bugs zit zonder te weten waar het probleem zit.</p>
-</section>
-<section id="goede-ontwikkelhabits">
-<h3>Goede ontwikkelhabits<a class="headerlink" href="#goede-ontwikkelhabits" title="Link to this heading">#</a></h3>
-<ul class="simple">
-<li><p>test na elke stap;</p></li>
-<li><p>controleer of de juiste data terugkomt;</p></li>
-<li><p>maak geen enorme wijzigingen zonder tussenstop;</p></li>
-<li><p>neem notities van problemen die je tegenkomt.</p></li>
-</ul>
-<p>Een project werkt het best als je het stap voor stap ontwikkelt.</p>
-</section>
+<p>Zo houd je overzicht en kun je na elke stap testen.</p>
 <section id="testplan-maak-dit-meteen">
-<h3>Testplan: Maak dit METEEN!<a class="headerlink" href="#testplan-maak-dit-meteen" title="Link to this heading">#</a></h3>
-<p>Maak nu al een testlijst met verwachtingen. Je vult die stap voor stap in:</p>
+<h3>Testplan: maak dit meteen<a class="headerlink" href="#testplan-maak-dit-meteen" title="Link to this heading">#</a></h3>
+<p>Maak nu al een testlijst met verwachtingen:</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Functie</p></th>
@@ -650,7 +613,31 @@ Werk in deze volgorde:</p>
 </tbody>
 </table>
 </div>
-<p>Door dit vooruit in te vullen, weet je precies wat goed moet werken!</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="waarop-word-je-al-beoordeeld-in-hoofdstuk-7">
+<h2>4. Waarop word je al beoordeeld in hoofdstuk 7?<a class="headerlink" href="#waarop-word-je-al-beoordeeld-in-hoofdstuk-7" title="Link to this heading">#</a></h2>
+<p>Deze onderdelen zijn straks onderdeel van de rubric:</p>
+<ol class="arabic simple">
+<li><p><strong>Artikelen tonen (READ):</strong> overzicht werkt en bevat naam, prijs en voorraad.</p></li>
+<li><p><strong>Opslaan artikel (CREATE):</strong> formulier voegt een artikel correct toe.</p></li>
+<li><p><strong>Wijzigen artikel (UPDATE):</strong> aanpassen werkt en is zichtbaar in het overzicht.</p></li>
+<li><p><strong>Verwijderen artikel (DELETE):</strong> verwijderen werkt veilig (met bevestiging).</p></li>
+<li><p><strong>Voorraadbeheer:</strong> voorraad wordt correct opgeslagen en bijgewerkt.</p></li>
+<li><p><strong>Logische layout en duidelijke knoppen:</strong> pagina is bruikbaar en overzichtelijk.</p></li>
+<li><p><strong>PHP-codekwaliteit:</strong> code is leesbaar en logisch opgebouwd.</p></li>
+</ol>
+<section id="bewijs-dat-je-moet-bewaren">
+<h3>Bewijs dat je moet bewaren<a class="headerlink" href="#bewijs-dat-je-moet-bewaren" title="Link to this heading">#</a></h3>
+<p>Bewaar tijdens het bouwen:</p>
+<ul class="simple">
+<li><p>je datamodel (schets of tabeloverzicht);</p></li>
+<li><p>SQL voor <code class="docutils literal notranslate"><span class="pre">INSERT</span></code>, <code class="docutils literal notranslate"><span class="pre">UPDATE</span></code> en <code class="docutils literal notranslate"><span class="pre">DELETE</span></code>;</p></li>
+<li><p>ingevuld testplan;</p></li>
+<li><p>korte notities van bugs en oplossingen.</p></li>
+</ul>
+<p>Dit materiaal gebruik je in hoofdstuk 8 voor je definitieve inlevering.</p>
 </section>
 </section>
 <hr class="docutils" />
@@ -659,7 +646,7 @@ Werk in deze volgorde:</p>
 <p>Voer alle opdrachten uit in jouw database: <code class="docutils literal notranslate"><span class="pre">nimmastream_&lt;gebruikersnaam&gt;</span></code>.</p>
 <section id="opdracht-1-ontwerp">
 <h3>Opdracht 1 - Ontwerp<a class="headerlink" href="#opdracht-1-ontwerp" title="Link to this heading">#</a></h3>
-<p>Maak een kort schema van je tabellen met kolommen en datatypes.</p>
+<p>Maak een schema van je tabellen met kolommen, datatypes en relaties.</p>
 </section>
 <section id="opdracht-2-basisfunctionaliteit">
 <h3>Opdracht 2 - Basisfunctionaliteit<a class="headerlink" href="#opdracht-2-basisfunctionaliteit" title="Link to this heading">#</a></h3>
@@ -684,7 +671,7 @@ Werk in deze volgorde:</p>
 </section>
 <section id="opdracht-5-kwaliteitscontrole">
 <h3>Opdracht 5 - Kwaliteitscontrole<a class="headerlink" href="#opdracht-5-kwaliteitscontrole" title="Link to this heading">#</a></h3>
-<p>Maak een checklist en vink af:</p>
+<p>Controleer en noteer:</p>
 <ul class="simple">
 <li><p>werkt elke CRUD-functie;</p></li>
 <li><p>kloppen foutmeldingen;</p></li>
@@ -699,7 +686,7 @@ Werk in deze volgorde:</p>
 <li><p>Waarom begin je bij een datamodel?</p></li>
 <li><p>Waarom bouw je eerst <code class="docutils literal notranslate"><span class="pre">READ</span></code> en daarna pas bewerken/verwijderen?</p></li>
 <li><p>Welke velden zijn essentieel voor een product?</p></li>
-<li><p>Hoe merk je dat je projectcode te rommelig wordt, en wat doe je dan?</p></li>
+<li><p>Welk bewijs moet je nu al bewaren voor de eindbeoordeling?</p></li>
 </ol>
 </section>
 <hr class="docutils" />
@@ -708,7 +695,8 @@ Werk in deze volgorde:</p>
 <ul class="simple">
 <li><p>Een goed project begint met ontwerp.</p></li>
 <li><p>CRUD bouw je het best stapsgewijs.</p></li>
-<li><p>Door tussentijds te testen voorkom je veel fouten aan het einde.</p></li>
+<li><p>Door tussentijds te testen voorkom je fouten aan het einde.</p></li>
+<li><p>Alles wat je nu bouwt, levert direct bewijs voor de rubric in hoofdstuk 8.</p></li>
 </ul>
 </section>
 <section id="huiswerk">
@@ -719,6 +707,7 @@ Werk in deze volgorde:</p>
 <li><p>toevoegen;</p></li>
 <li><p>wijzigen;</p></li>
 <li><p>verwijderen;</p></li>
+<li><p>ingevuld testplan (eerste versie);</p></li>
 <li><p>korte notitie van wat nog ontbreekt.</p></li>
 </ul>
 </section>
@@ -768,7 +757,7 @@ Werk in deze volgorde:</p>
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Hoofdstuk 8: Webshopproject - afronding en presentatie</p>
+        <p class="prev-next-title">Hoofdstuk 8: Webshopproject - afronding en beoordeling</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -791,19 +780,14 @@ Werk in deze volgorde:</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#leerdoelen">Leerdoelen</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#projectcontext">1. Projectcontext</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waarom-is-een-webshop-een-goed-project">Waarom is een webshop een goed project?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#projectcontext">1. Projectcontext</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datamodel">2. Datamodel</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bouwstrategie-stap-voor-stap">3. Bouwstrategie (stap voor stap)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#testplan-maak-dit-meteen">Testplan: maak dit meteen</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datamodel">2. Datamodel</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waar-moet-je-bij-het-datamodel-aan-denken">Waar moet je bij het datamodel aan denken?</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#voorbeeld-van-logisch-nadenken">Voorbeeld van logisch nadenken</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bouwstrategie">3. Bouwstrategie</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#waarom-deze-volgorde">Waarom deze volgorde?</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#goede-ontwikkelhabits">Goede ontwikkelhabits</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#testplan-maak-dit-meteen">Testplan: Maak dit METEEN!</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#waarop-word-je-al-beoordeeld-in-hoofdstuk-7">4. Waarop word je al beoordeeld in hoofdstuk 7?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bewijs-dat-je-moet-bewaren">Bewijs dat je moet bewaren</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#opdrachten">Opdrachten</a><ul class="nav section-nav flex-column">
