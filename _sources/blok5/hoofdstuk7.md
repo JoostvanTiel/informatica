@@ -80,7 +80,7 @@ Maak nu al een testlijst met verwachtingen:
 
 ---
 
-## 4. Waarop word je al beoordeeld in hoofdstuk 7?
+## 4. Waarop word je beoordeeld
 
 Deze onderdelen zijn straks onderdeel van de rubric:
 
@@ -91,17 +91,6 @@ Deze onderdelen zijn straks onderdeel van de rubric:
 5. **Voorraadbeheer:** voorraad wordt correct opgeslagen en bijgewerkt.
 6. **Logische layout en duidelijke knoppen:** pagina is bruikbaar en overzichtelijk.
 7. **PHP-codekwaliteit:** code is leesbaar en logisch opgebouwd.
-
-### Bewijs dat je moet bewaren
-
-Bewaar tijdens het bouwen:
-
-- je datamodel (schets of tabeloverzicht);
-- SQL voor `INSERT`, `UPDATE` en `DELETE`;
-- ingevuld testplan;
-- korte notities van bugs en oplossingen.
-
-Dit materiaal gebruik je in hoofdstuk 8 voor je definitieve inlevering.
 
 ---
 
