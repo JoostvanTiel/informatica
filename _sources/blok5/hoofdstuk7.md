@@ -22,9 +22,17 @@ Je bouwt een webshop waar gebruikers producten kunnen bekijken en beheren.
 Minimale onderdelen:
 
 - productoverzicht;
+- account aanmaken;
+- account verwijderen;
+- bestelling plaatsen;
+- voorraad bijwerken.
+
+Extra onderdelen:
+
+- verificatie (admin account);
+- product verwijderen;
 - product toevoegen;
-- product aanpassen;
-- product verwijderen.
+- product aanpassen.
 
 ### Waarom is een webshop een goed project?
 
