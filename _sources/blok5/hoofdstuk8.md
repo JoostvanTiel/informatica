@@ -84,22 +84,6 @@ Per criterium krijg je 0, 1, 3 of 5 punten.
 | Vormgeving                      | Verzorgde, consistente vormgeving                  | Basisvormgeving aanwezig                           | Nauwelijks vormgeving                    |
 | PHP-codekwaliteit               | Code is logisch, leesbaar en netjes opgebouwd      | Code werkt maar kan duidelijker                    | Code is onoverzichtelijk of foutgevoelig |
 
-> Let op: een functie die niet aantoonbaar getest is, kan niet als “uitstekend” beoordeeld worden.
-
----
-
-## 4. Wat moet je inleveren per criterium?
-
-Zorg dat je per rubric-onderdeel bewijs hebt:
-
-- codebestanden (PHP/HTML/CSS/SQL);
-- ingevuld testoverzicht;
-- korte bugfix-notities (probleem → oorzaak → oplossing);
-- minimaal 3 schermafbeeldingen van werkende onderdelen;
-- korte reflectie.
-
-Als bewijs ontbreekt, kan dat criterium niet hoger dan “beperkt” beoordeeld worden.
-
 ---
 
 ## Opdrachten
@@ -123,6 +107,8 @@ Los minimaal 3 gevonden problemen op en noteer:
 2. oorzaak;
 3. oplossing.
 
+Als je geen fouten hebt gevonden, kun je hier nadenken over extra functionaliteit, je website nog mooier maken of extra beveiliging inbouwen.
+
 ### Opdracht 3 - Reflectie
 
 Beantwoord kort:
@@ -132,17 +118,3 @@ Beantwoord kort:
 3. Welke stap in dit blok was voor jou de grootste sprong?
 
 ---
-
-## Check je begrip
-
-1. Waarom test je ook foutscenario's?
-2. Waarom moet je bewijs per criterium verzamelen?
-3. Wanneer kun je op een criterium “uitstekend” scoren?
-
----
-
-## Samenvatting
-
-- Een goed project is gebouwd, getest en aantoonbaar onderbouwd.
-- De rubric bepaalt waarop je beoordeeld wordt.
-- Zonder bewijs geen hoge beoordeling.
