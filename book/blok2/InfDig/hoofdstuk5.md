@@ -124,7 +124,7 @@ Digitale audio bestaat uit veel meetwaarden. Zonder compressie bevat een mono-op
 44.100 samples per seconde x 16 bits x 10 seconden
 = 7.056.000 bits
 = 882.000 bytes
-= ongeveer 861 KB
+= 882 kB
 ```
 
 Bij MP3 met een bitrate van 128 kilobit per seconde bevat dezelfde tien seconden:
@@ -133,7 +133,7 @@ Bij MP3 met een bitrate van 128 kilobit per seconde bevat dezelfde tien seconden
 128.000 bits per seconde x 10 seconden
 = 1.280.000 bits
 = 160.000 bytes
-= ongeveer 156 KB
+= 160 kB
 ```
 
 De MP3 is in dit vereenvoudigde voorbeeld ongeveer vijf keer kleiner.
@@ -149,7 +149,8 @@ Een frame van 1920 x 1080 pixels met 24 bits per pixel gebruikt onbewerkt:
 ```text
 1920 x 1080 x 24 bits
 = 49.766.400 bits
-= ongeveer 6,22 MB per frame
+= 6.220.800 bytes
+= 6,22 MB per frame
 ```
 
 Bij 30 fps duurt één seconde dus 30 x 6,22 MB = ongeveer 186,6 MB. Tien seconden onbewerkte video zou dus ongeveer 1,87 GB gebruiken.
