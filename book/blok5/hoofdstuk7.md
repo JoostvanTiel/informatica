@@ -71,6 +71,7 @@ Een goed datamodel is het fundament van een goed project.
 
 ## 3. Bouwstrategie
 
+In projecten met langdurige opslag wordt vaak gewerkt met het CRUD-model. CRUD staat voor 'Create', 'Read', 'Update' en 'Delete'. Dit is een handige afkorting waarmee je kunt checken of je project aan alle eisen voldoet.
 Werk in deze volgorde:
 
 1. database opzetten;
