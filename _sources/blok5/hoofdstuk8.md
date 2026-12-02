@@ -68,21 +68,21 @@ Per criterium krijg je 0, 1, 3 of 5 punten.
 - **1 punt:** beperkt
 - **0 punten:** niet aanwezig / werkt niet
 
-| Criterium | 5 punten (uitstekend) | 3 punten (voldoende) | 1 punt (beperkt) |
-| --- | --- | --- | --- |
-| Werking van de webshop | Alle kernfuncties werken stabiel | Meeste functies werken, enkele fouten | Nauwelijks werkende functionaliteit |
-| Artikelen tonen (READ) | Artikelen worden correct en overzichtelijk getoond | Gegevens worden getoond met kleine onvolkomenheden | Slechts deels zichtbaar of onduidelijk |
-| Voorraadbeheer | Voorraad klopt en wordt consequent bijgewerkt | Voorraad werkt, maar niet overal consequent | Geen werkend voorraadbeheer |
-| Opslaan artikel (CREATE) | `INSERT` werkt met correcte validatie | `INSERT` werkt, validatie beperkt | Opslaan werkt niet of onbetrouwbaar |
-| Nieuwe klant/account | Account aanmaken werkt correct en veilig | Account aanmaken werkt deels | Geen bruikbare accountaanmaak |
-| Wijzigen artikel (UPDATE) | `UPDATE` werkt correct en volledig | `UPDATE` werkt gedeeltelijk | Wijzigen werkt niet betrouwbaar |
-| Verwijderen artikel (DELETE) | `DELETE` werkt correct en gecontroleerd | `DELETE` werkt, met tekortkomingen | Verwijderen werkt niet bruikbaar |
-| Feedback aan gebruiker | Duidelijke succes- en foutmeldingen | Beperkte feedback aanwezig | Geen bruikbare feedback |
-| Logische layout | Structuur is logisch en prettig te volgen | Structuur is bruikbaar maar onrustig | Chaotische of onduidelijke opbouw |
-| Duidelijkheid knoppen/navigatie | Knoppen en routes zijn direct duidelijk | Navigatie is meestal duidelijk | Navigatie werkt verwarrend |
-| Autorisatie | Autorisatie is correct toegepast waar nodig | Autorisatie is deels aanwezig | Geen bruikbare autorisatie |
-| Vormgeving | Verzorgde, consistente vormgeving | Basisvormgeving aanwezig | Nauwelijks vormgeving |
-| PHP-codekwaliteit | Code is logisch, leesbaar en netjes opgebouwd | Code werkt maar kan duidelijker | Code is onoverzichtelijk of foutgevoelig |
+| Criterium                       | 5 punten (uitstekend)                              | 3 punten (voldoende)                               | 1 punt (beperkt)                         |
+| ------------------------------- | -------------------------------------------------- | -------------------------------------------------- | ---------------------------------------- |
+| Werking van de webshop          | Alle kernfuncties werken stabiel                   | Meeste functies werken, enkele fouten              | Nauwelijks werkende functionaliteit      |
+| Artikelen tonen (READ)          | Artikelen worden correct en overzichtelijk getoond | Gegevens worden getoond met kleine onvolkomenheden | Slechts deels zichtbaar of onduidelijk   |
+| Voorraadbeheer                  | Voorraad klopt en wordt consequent bijgewerkt      | Voorraad werkt, maar niet overal consequent        | Geen werkend voorraadbeheer              |
+| Opslaan artikel (CREATE)        | `INSERT` werkt met correcte validatie              | `INSERT` werkt, validatie beperkt                  | Opslaan werkt niet of onbetrouwbaar      |
+| Nieuwe klant/account            | Account aanmaken werkt correct en veilig           | Account aanmaken werkt deels                       | Geen bruikbare accountaanmaak            |
+| Wijzigen artikel (UPDATE)       | `UPDATE` werkt correct en volledig                 | `UPDATE` werkt gedeeltelijk                        | Wijzigen werkt niet betrouwbaar          |
+| Verwijderen artikel (DELETE)    | `DELETE` werkt correct en gecontroleerd            | `DELETE` werkt, met tekortkomingen                 | Verwijderen werkt niet bruikbaar         |
+| Feedback aan gebruiker          | Duidelijke succes- en foutmeldingen                | Beperkte feedback aanwezig                         | Geen bruikbare feedback                  |
+| Logische layout                 | Structuur is logisch en prettig te volgen          | Structuur is bruikbaar maar onrustig               | Chaotische of onduidelijke opbouw        |
+| Duidelijkheid knoppen/navigatie | Knoppen en routes zijn direct duidelijk            | Navigatie is meestal duidelijk                     | Navigatie werkt verwarrend               |
+| Autorisatie                     | Autorisatie is correct toegepast waar nodig        | Autorisatie is deels aanwezig                      | Geen bruikbare autorisatie               |
+| Vormgeving                      | Verzorgde, consistente vormgeving                  | Basisvormgeving aanwezig                           | Nauwelijks vormgeving                    |
+| PHP-codekwaliteit               | Code is logisch, leesbaar en netjes opgebouwd      | Code werkt maar kan duidelijker                    | Code is onoverzichtelijk of foutgevoelig |
 
 > Let op: een functie die niet aantoonbaar getest is, kan niet als “uitstekend” beoordeeld worden.
 
@@ -104,7 +104,7 @@ Als bewijs ontbreekt, kan dat criterium niet hoger dan “beperkt” beoordeeld 
 
 ## Opdrachten
 
-Voer alle opdrachten uit in jouw database: `nimmastream_<gebruikersnaam>`.
+Voer alle opdrachten uit in jouw database: `webshop_<gebruikersnaam>`.
 
 ### Opdracht 1 - Testplan afronden
 
@@ -123,17 +123,7 @@ Los minimaal 3 gevonden problemen op en noteer:
 2. oorzaak;
 3. oplossing.
 
-### Opdracht 3 - Bewijsmap maken
-
-Verzamel in één map/document:
-
-- datamodel;
-- SQL-fragmenten (`INSERT`, `UPDATE`, `DELETE`);
-- testtabel;
-- bugfix-notities;
-- schermafbeeldingen van werkende functies.
-
-### Opdracht 4 - Reflectie
+### Opdracht 3 - Reflectie
 
 Beantwoord kort:
 
@@ -156,13 +146,3 @@ Beantwoord kort:
 - Een goed project is gebouwd, getest en aantoonbaar onderbouwd.
 - De rubric bepaalt waarop je beoordeeld wordt.
 - Zonder bewijs geen hoge beoordeling.
-
-## Inlevering
-
-Lever in:
-
-- broncode;
-- testoverzicht;
-- bugfix-notities;
-- bewijsmap (incl. screenshots);
-- korte reflectie.
