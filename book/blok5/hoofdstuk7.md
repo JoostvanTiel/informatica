@@ -11,7 +11,7 @@ Je leert:
 - basis-CRUD bouwen voor producten;
 - gestructureerd testen tijdens het bouwen.
 
-Aan het einde van dit hoofdstuk heb je een eerste werkende versie van je webshop.
+Aan het einde van dit hoofdstuk heb je een eerste werkende versie van je webshop plus bewijs voor de beoordeling in hoofdstuk 8.
 
 ---
 
@@ -34,12 +34,6 @@ Extra onderdelen:
 - product toevoegen;
 - product aanpassen.
 
-### Waarom is een webshop een goed project?
-
-Een webshop laat veel leerdoelen samenkomen: databases, query's, formulieren, HTML, PHP en veiligheid. Het is dus een ideaal eindproject omdat je alle onderdelen van dit blok in een praktisch voorbeeld kunt inzetten.
-
-In plaats van losse SQL-opdrachten te maken, ga je nu een echte applicatie bouwen met een duidelijke gebruikersdoelstelling.
-
 ---
 
 ## 2. Datamodel
@@ -56,23 +50,13 @@ Denk vooraf na over:
 - verplichte velden;
 - relaties tussen tabellen.
 
-### Waar moet je bij het datamodel aan denken?
+Een goed datamodel is het fundament van je project en telt mee in de beoordeling.
 
-Je bouwt niet zomaar tabellen, maar een logische structuur. Een product heeft een naam, prijs en voorraad. Een bestelling hoort bij een gebruiker en bevat meestal meerdere producten. Als je dit goed ontwerpt, wordt het bouwen van formulieren en query's veel eenvoudiger.
+---
 
-### Voorbeeld van logisch nadenken
+## 3. Bouwstrategie (stap voor stap)
 
-- elk product heeft een unieke `id`;
-- een bestelling verwijst naar een gebruiker via een `user_id`;
-- een artikel hoort bij een product en een bestelling;
-- een prijs en voorraad zijn belangrijke informatie die je niet wilt missen.
-
-Een goed datamodel is het fundament van een goed project.
-
-## 3. Bouwstrategie
-
-In projecten met langdurige opslag wordt vaak gewerkt met het CRUD-model. CRUD staat voor 'Create', 'Read', 'Update' en 'Delete'. Dit is een handige afkorting waarmee je kunt checken of je project aan alle eisen voldoet.
-Werk in deze volgorde:
+Gebruik deze volgorde:
 
 1. database opzetten;
 2. `READ` bouwen (overzichtspagina);
@@ -80,24 +64,11 @@ Werk in deze volgorde:
 4. `UPDATE` toevoegen;
 5. `DELETE` toevoegen.
 
-Zo houd je overzicht en kun je tussendoor testen.
+Zo houd je overzicht en kun je na elke stap testen.
 
-### Waarom deze volgorde?
+### Testplan: maak dit meteen
 
-Je wilt kleine successen bouwen. Eerst zorg je dat je data überhaupt kunt zien. Daarna voeg je een nieuwe product toe. Daarna kun je een product aanpassen. Pas als dat werkt, kun je het verwijderen. Zo voorkom je dat je later midden in een chaos van bugs zit zonder te weten waar het probleem zit.
-
-### Goede ontwikkelhabits
-
-- test na elke stap;
-- controleer of de juiste data terugkomt;
-- maak geen enorme wijzigingen zonder tussenstop;
-- neem notities van problemen die je tegenkomt.
-
-Een project werkt het best als je het stap voor stap ontwikkelt.
-
-### Testplan: Maak dit METEEN!
-
-Maak nu al een testlijst met verwachtingen. Je vult die stap voor stap in:
+Maak nu al een testlijst met verwachtingen:
 
 | Functie   | Actie                   | Verwachte uitkomst       | Werkelijke uitkomst | Status |
 | --------- | ----------------------- | ------------------------ | ------------------- | ------ |
@@ -107,7 +78,30 @@ Maak nu al een testlijst met verwachtingen. Je vult die stap voor stap in:
 | DELETE    | Product verwijderen     | Product weg uit tabel    |                     |        |
 | Validatie | Leeg veld versturen     | Foutmelding              |                     |        |
 
-Door dit vooruit in te vullen, weet je precies wat goed moet werken!
+---
+
+## 4. Waarop word je al beoordeeld in hoofdstuk 7?
+
+Deze onderdelen zijn straks onderdeel van de rubric:
+
+1. **Artikelen tonen (READ):** overzicht werkt en bevat naam, prijs en voorraad.
+2. **Opslaan artikel (CREATE):** formulier voegt een artikel correct toe.
+3. **Wijzigen artikel (UPDATE):** aanpassen werkt en is zichtbaar in het overzicht.
+4. **Verwijderen artikel (DELETE):** verwijderen werkt veilig (met bevestiging).
+5. **Voorraadbeheer:** voorraad wordt correct opgeslagen en bijgewerkt.
+6. **Logische layout en duidelijke knoppen:** pagina is bruikbaar en overzichtelijk.
+7. **PHP-codekwaliteit:** code is leesbaar en logisch opgebouwd.
+
+### Bewijs dat je moet bewaren
+
+Bewaar tijdens het bouwen:
+
+- je datamodel (schets of tabeloverzicht);
+- SQL voor `INSERT`, `UPDATE` en `DELETE`;
+- ingevuld testplan;
+- korte notities van bugs en oplossingen.
+
+Dit materiaal gebruik je in hoofdstuk 8 voor je definitieve inlevering.
 
 ---
 
@@ -117,7 +111,7 @@ Voer alle opdrachten uit in jouw database: `nimmastream_<gebruikersnaam>`.
 
 ### Opdracht 1 - Ontwerp
 
-Maak een kort schema van je tabellen met kolommen en datatypes.
+Maak een schema van je tabellen met kolommen, datatypes en relaties.
 
 ### Opdracht 2 - Basisfunctionaliteit
 
@@ -140,7 +134,7 @@ Voeg knoppen of links toe voor:
 
 ### Opdracht 5 - Kwaliteitscontrole
 
-Maak een checklist en vink af:
+Controleer en noteer:
 
 - werkt elke CRUD-functie;
 - kloppen foutmeldingen;
@@ -153,7 +147,7 @@ Maak een checklist en vink af:
 1. Waarom begin je bij een datamodel?
 2. Waarom bouw je eerst `READ` en daarna pas bewerken/verwijderen?
 3. Welke velden zijn essentieel voor een product?
-4. Hoe merk je dat je projectcode te rommelig wordt, en wat doe je dan?
+4. Welk bewijs moet je nu al bewaren voor de eindbeoordeling?
 
 ---
 
@@ -161,7 +155,8 @@ Maak een checklist en vink af:
 
 - Een goed project begint met ontwerp.
 - CRUD bouw je het best stapsgewijs.
-- Door tussentijds te testen voorkom je veel fouten aan het einde.
+- Door tussentijds te testen voorkom je fouten aan het einde.
+- Alles wat je nu bouwt, levert direct bewijs voor de rubric in hoofdstuk 8.
 
 ## Huiswerk
 
@@ -171,4 +166,5 @@ Lever een eerste werkende versie op met:
 - toevoegen;
 - wijzigen;
 - verwijderen;
+- ingevuld testplan (eerste versie);
 - korte notitie van wat nog ontbreekt.
