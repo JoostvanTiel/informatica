@@ -107,7 +107,7 @@ Dit materiaal gebruik je in hoofdstuk 8 voor je definitieve inlevering.
 
 ## Opdrachten
 
-Voer alle opdrachten uit in jouw database: `nimmastream_<gebruikersnaam>`.
+Voer alle opdrachten uit in jouw database: `webshop_<gebruikersnaam>`.
 
 ### Opdracht 1 - Ontwerp
 
